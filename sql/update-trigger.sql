@@ -1,0 +1,3 @@
+UPDATE public.produtos_filial
+SET codigo_fornecedor_origem = codigo_fornecedor_origem
+WHERE codigo_fornecedor_origem IS NOT NULL;
